@@ -1,0 +1,17 @@
+build/
+out/
+
+.vscode/
+*.swp
+*.swo
+
+model/*.onnx
+model/*.om
+model/*.pt
+model/kernel_meta/
+
+data/*.jpg
+data/*.png
+
+
+.DS_Store
